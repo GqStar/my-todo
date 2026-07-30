@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=ZCOOL+KuaiLe&display=swap');
+
+/* ── Reset ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Design Tokens: 手账风浅色粉彩 ── */
+:root {
+  --bg:         #FFFBF5;
+  --card:       #FFFFFF;
+  --text:       #5C4A3A;
+  --text-muted: #B8A898;
+  --divider:    #EDE4D8;
+  --pink:       #E8B4B8;
+  --pink-deep:  #D49198;
+  --mint:       #A8D5BA;
+  --mint-deep:  #7DB894;
+  --lavender:   #C4C0E2;
+  --peach:      #F5D5B8;
+  --sky:        #B8D4E8;
+  --shadow:     0 2px 12px rgba(92, 74, 58, 0.06);
+  --radius:     12px;
+  --radius-sm:  8px;
+}
+
+/* ── Body ── */
+body {
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  background-image: radial-gradient(circle, #EDE4D8 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px 120px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Keyframes ── */
+@keyframes checkPop {
+  0%   { transform: scale(0) rotate(-30deg); }
+  60%  { transform: scale(1.3) rotate(5deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Focus ── */
+:focus-visible {
+  outline: 2px solid var(--pink-deep);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  body {
+    padding: 32px 12px 80px;
+  }
+}

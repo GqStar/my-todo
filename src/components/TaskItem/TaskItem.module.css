@@ -1,0 +1,32 @@
+.taskItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  animation: slideIn 0.25s ease-out;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.removing {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.completed .text {
+  color: var(--text-muted);
+  text-decoration: line-through;
+  text-decoration-color: var(--text-muted);
+  text-decoration-thickness: 1px;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.55;
+  word-break: break-word;
+  transition: color 0.25s;
+}

@@ -1,0 +1,21 @@
+.header {
+  margin-bottom: 28px;
+}
+
+.h1 {
+  font-family: "ZCOOL KuaiLe", "Zhi Mang Xing", cursive, sans-serif;
+  font-size: 2.6rem;
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+}
+
+.sub {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}

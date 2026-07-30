@@ -1,0 +1,61 @@
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input {
+  flex: 1;
+  border: none;
+  border-bottom: 2px dotted var(--divider);
+  background: transparent;
+  padding: 8px 4px;
+  font-size: 1rem;
+  color: var(--text);
+  outline: none;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.input:focus {
+  border-bottom-color: var(--pink-deep);
+  border-bottom-style: solid;
+}
+
+.input::placeholder {
+  color: #D0C8BD;
+}
+
+.btn {
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--pink);
+  background: transparent;
+  color: var(--pink-deep);
+  font-size: 1.3rem;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  flex-shrink: 0;
+  font-family: inherit;
+}
+
+.btn:hover {
+  background: var(--pink);
+  color: #fff;
+}
+
+.btn:active {
+  transform: scale(0.94);
+}

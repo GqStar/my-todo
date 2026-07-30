@@ -1,0 +1,30 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8px 0;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+}
+
+.counter {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.btnClear {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-family: inherit;
+  letter-spacing: 0.03em;
+  padding: 4px 0;
+  transition: color 0.15s;
+  font-weight: 600;
+}
+
+.btnClear:hover {
+  color: var(--pink-deep);
+}

@@ -1,0 +1,37 @@
+.meta {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 0.03em;
+  align-items: center;
+}
+
+.priority {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.date {
+  display: flex;
+  align-items: center;
+}
+
+.priHigh {
+  color: #C88060;
+  background: #FDF0EA;
+}
+
+.priMedium {
+  color: #8B7BB5;
+  background: #F3F0FA;
+}
+
+.priLow {
+  color: #6B95B0;
+  background: #EEF4F8;
+}
